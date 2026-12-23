@@ -1,0 +1,72 @@
+# ===== Qt / CMake 构建产物 =====
+# Qt Creator 生成的构建目录（每个子工程各一份）
+build/
+build-*/
+*/build/
+*/build-*/
+out/
+
+# CMake 中间文件
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+CMakeUserPresets.json
+
+# Makefile / Ninja 生成物
+Makefile
+*.ninja
+*.ninja.d
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# Qt 的 moc / uic / rcc 自动生成文件
+*_autogen/
+*.autogen/
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+ui_*.h
+qrc_*.cpp
+qrc_*.h
+.qmake.stash
+.qmake.cache
+
+# ===== Qt Creator 个人配置 =====
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.pro.user
+*.pro.user.*
+.qtcreator/
+.qtc_clangd/
+*.autosave
+
+# ===== 编译输出 / 可执行文件 =====
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.dSYM/
+
+# ===== 部署 / 打包输出 =====
+deploy/
+dist/
+
+# ===== 系统与编辑器 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
